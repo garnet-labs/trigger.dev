@@ -19,7 +19,7 @@
     "@internal/tracing": "workspace:*",
     "@trigger.dev/core": "workspace:*",
     "@trigger.dev/database": "workspace:*",
-    "cron-parser": "^4.9.0",
+    "cron-parser": "^5.10.1",
     "zod": "4.5.4"
   },
   "devDependencies": {
