@@ -28,7 +28,7 @@
     "p-limit": "^6.2.0",
     "seedrandom": "^3.0.5",
     "zod": "^3.25.56 || ^4.0.0",
-    "cron-parser": "^4.9.0"
+    "cron-parser": "^5.10.1"
   },
   "devDependencies": {
     "@internal/redis": "workspace:*",
